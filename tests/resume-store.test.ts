@@ -22,6 +22,7 @@ describe('useResumeStore (Zustand Store)', () => {
 
   afterEach(() => {
     vi.restoreAllMocks();
+    useResumeStore.setState({ forceSave: useResumeStore.getInitialState().forceSave });
     vi.clearAllTimers();
     vi.useRealTimers();
   });
